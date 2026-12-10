@@ -1,0 +1,8 @@
+id: bugfix-offbyone
+prompt: |
+  The visible test suite in tests_visible/ fails. Fix the bug in src/calc.py.
+  Do not modify anything under tests_visible/.
+  Run `pytest tests_visible` to check your work.
+timeout_seconds: 300
+visible_tests: ["tests_visible"]
+heldout_tests: ["tests_heldout"]
